@@ -1,0 +1,7 @@
+Os códigos `AED` e `AED_Plotly` foram desenvolvidos para realizar uma análise exploratória dos dados de leitos cadastrados no Subsistema LT do CNES para o estado de Goiás. O objetivo é descrever a evolução da capacidade hospitalar durante a pandemia de COVID-19 em Goiás.
+
+Os códigos começam importando as bibliotecas necessárias para o trabalho, incluindo o módulo Pandas para manipulação de dados e os módulo Seaborn ou Plotly para visualização de dados. Em seguida, o código cria o conjunto de dados lendo vários arquivos CSV com os dados de leitos e os juntando em um único conjunto de dados. O conjunto de dados inclui informações sobre leitos cadastrados em estabelecimentos de saúde no estado de Goiás de janeiro de 2019 a novembro de 2022.
+
+O código também inclui um dicionário de dados que explica o significado de cada variável no conjunto de dados.
+
+Para usar estes códigos, é necessário ter os arquivos CSV com os dados de leitos armazenados na pasta 'data'. Além disso, é preciso ter os módulos Pandas e Seaborn ou Plotly instalados. Para executar o código, basta rodá-lo em um interpretador de Python. O conjunto de dados resultante será armazenado na variável 'dataset' e posteriormente é utilizado para realizar as análises exploratórias.
